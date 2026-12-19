@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Bos Buddy</string>
+    <string name="app_subtitle">Jouw gids op het park</string>
+    <string name="welcome_message">Welkom! Ik help je de weg vinden op het park.</string>
+    <string name="choose_destination">Kies een bestemming</string>
+    <string name="thinking_message">Even kijken in de kennisbank…</string>
+    <string name="input_placeholder">Typ je vraag…</string>
+    <string name="send_button_cd">Verstuur bericht</string>
+    <string name="mic_button_cd">Spreek je vraag in</string>
+    <string name="stop_mic_cd">Stop met luisteren</string>
+    <string name="tts_toggle_cd">Voorlezen aan of uit</string>
+    <string name="recenter_map_cd">Centreer kaart op locatie</string>
+    <string name="open_google_maps">Open in Google Maps</string>
+    <string name="clear_route_cd">Route wissen</string>
+    <string name="nav_guide">Parkgids</string>
+    <string name="nav_knowledge_base">Kennisbank</string>
+    <string name="footer_caption">AI-gids met jouw parkinfo</string>
+    <string name="manage_knowledge_base">Kennisbank beheren</string>
+    <string name="quick_info_title">Snelle info</string>
+    <string name="route_destinations_title">Navigeer naar</string>
+
+    <!-- Sign-in screen -->
+    <string name="auth_title">Welkom bij Bos Buddy</string>
+    <string name="auth_subtitle">Jouw meertalige AI-parkgids met live kaartnavigatie en eigen parkkennisbank.</string>
+    <string name="sign_in_with_google">Inloggen met Google</string>
+    <string name="sign_out">Uitloggen</string>
+    <string name="auth_feature_nav">Live kaart &amp; wandelroutes op het park</string>
+    <string name="auth_feature_ai">Meertalige AI-gids (NL, EN, FR, DE, ES)</string>
+    <string name="auth_feature_kb">Synchroniseer parkdocumenten in de cloud</string>
+
+    <!-- Knowledge Base screen -->
+    <string name="kb_title">Kennisbank</string>
+    <string name="kb_upload_title">Document uploaden</string>
+    <string name="kb_upload_subtitle">Tekst (.txt, .md), Word (.docx), of PDF</string>
+    <string name="kb_paste_button">Tekst toevoegen</string>
+    <string name="kb_seed_demo_button">Standaard parkinfo laden</string>
+    <string name="kb_loaded_sources">Geladen bronnen (%1$d)</string>
+    <string name="kb_empty_title">Nog geen parkdocumenten</string>
+    <string name="kb_empty_subtitle">Upload een bestand, plak parkinformatie, of laad de standaard parkgids zodat Bos Buddy direct vragen kan beantwoorden.</string>
+    <string name="kb_chunks_count">%1$d stukjes</string>
+    <string name="kb_delete_cd">Bron verwijderen</string>
+    <string name="kb_delete_confirm_title">Bron verwijderen?</string>
+    <string name="kb_delete_confirm_message">Weet je zeker dat je \"%1$s\" en alle bijbehorende stukjes wilt verwijderen?</string>
+    <string name="kb_confirm_delete">Verwijderen</string>
+    <string name="kb_cancel">Annuleren</string>
+    <string name="kb_add_note_title">Parkinformatie toevoegen</string>
+    <string name="kb_doc_name_label">Titel van document</string>
+    <string name="kb_doc_content_label">Parkinformatie (openingstijden, regels, huisjes…)</string>
+    <string name="kb_save">Opslaan</string>
+    <string name="kb_back_cd">Terug naar parkgids</string>
+
+    <!-- Voice & Location -->
+    <string name="listening_prompt">Luister… spreek je vraag of bestemming.</string>
+    <string name="mic_permission_denied">Microfoontoegang geweigerd. Typ je vraag hieronder.</string>
+    <string name="speech_not_understood">Spraak niet verstaan. Probeer opnieuw of typ je vraag.</string>
+    <string name="speech_unavailable">Spraakherkenning is niet beschikbaar op dit apparaat.</string>
+    <string name="gps_active">Live GPS actief</string>
+    <string name="gps_startpoint">Startpunt (Hoofdingang)</string>
+    <string name="enable_gps">GPS aanzetten</string>
+    <string name="steps_format">Stap %1$d / %2$d</string>
+</resources>

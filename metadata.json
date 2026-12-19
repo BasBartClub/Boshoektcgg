@@ -1,0 +1,6 @@
+{
+  "name": "Bos Buddy",
+  "description": "Meertalige AI-parkgids met live kaartnavigatie, spraakassistent en kennisbankbeheer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,68 @@
+{
+  "entities": {
+    "KnowledgeSource": {
+      "title": "KnowledgeSource",
+      "description": "Metadata for an uploaded park knowledge base document.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Original filename or title of the park document (1-200 chars)."
+        },
+        "sizeBytes": {
+          "type": "integer",
+          "description": "Size of the source document in bytes (0-10000000)."
+        },
+        "chunkCount": {
+          "type": "integer",
+          "description": "Total number of text chunks stored for this source (1-500)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the document was uploaded; clients must write FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["name", "sizeBytes", "chunkCount", "createdAt"]
+    },
+    "KnowledgeChunk": {
+      "title": "KnowledgeChunk",
+      "description": "A searchable ~800-character text chunk extracted from a KnowledgeSource for Bos Buddy AI retrieval.",
+      "type": "object",
+      "properties": {
+        "sourceId": {
+          "type": "string",
+          "description": "Parent KnowledgeSource document ID."
+        },
+        "sourceName": {
+          "type": "string",
+          "description": "Denormalized display name of the parent KnowledgeSource."
+        },
+        "chunkIndex": {
+          "type": "integer",
+          "description": "Zero-based sequential index of this chunk within its source (0-500)."
+        },
+        "content": {
+          "type": "string",
+          "description": "Extracted plain text content of the chunk (1-4000 chars)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the chunk was created; clients must write FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["sourceId", "sourceName", "chunkIndex", "content", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/knowledgeSources/{sourceId}": {
+      "schema": { "$ref": "#/entities/KnowledgeSource" },
+      "description": "Per-user uploaded park knowledge base document sources."
+    },
+    "/users/{userId}/knowledgeChunks/{chunkId}": {
+      "schema": { "$ref": "#/entities/KnowledgeChunk" },
+      "description": "Per-user text chunks belonging to uploaded park knowledge base documents."
+    }
+  }
+}
